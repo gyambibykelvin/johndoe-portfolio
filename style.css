@@ -1,9 +1,11 @@
+/* General reset */
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+/* Colors */
 :root{
     --primary-color: #4e54c8;
     --secondary-color: #8f94fb;
@@ -20,6 +22,7 @@ body{
     transition: all 0.3s ease-in-out;
 }
 
+/* Introduction section- Hero */
 .hero-container{
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -59,6 +62,8 @@ p span{
     border-radius: 25px;
     margin-left: 50px;
     filter: grayscale(100%);
+    transition: all 0.6s ease-in-out;
+    object-fit: cover;
 }
 
 .left-hero .btn-cv{
@@ -68,6 +73,7 @@ p span{
     padding: 4px;
     width: 195px;
     transition: all 0.4s ease-in-out;
+    background-color:  var(--span-color);
 }
 
 .right-hero img:hover{
@@ -79,7 +85,7 @@ p span{
 
 
 .left-hero .btn-cv:hover{
-    background-color: var(--span-color);
+    background-color: #60eb83;
     transition: all 0.s ease-in-out;
     cursor: pointer;
 }
@@ -108,7 +114,7 @@ p span{
     padding: 10px;
 }
 
-.about-container h2{
+.about-container h2, .project-section h2{
     font-size: 2em;
     text-align: center;
     margin-top: 25px;
@@ -141,3 +147,215 @@ p span{
     box-shadow: 1px 2px 15px rgba(0, 0, 0, 0.1);
 }
 
+
+/* Project section */
+.project-section .project-container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    gap: 20px;
+    margin-left: 20px;
+}
+
+.project-section h2{
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+.project-card{
+    border: 1px solid var(--color-grey-5);
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.project-card:hover{
+    box-shadow: 1px 2px 15px rgba(0, 0, 0, 0.2);
+    transform: scaleY(1.1);
+    transition: all 0.4s ease-in-out;
+    cursor: pointer;
+}
+
+.project-card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.project-card p:first-child{
+    font-size: 1.1rem;
+    color: var(--text-color);
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.project-card p:nth-child(2){
+    font-size: 0.9rem;
+    color: var(--text-color);
+    text-align: left;
+}
+
+/* Skills section */
+.skills-section{
+    padding: 20px;
+}
+
+.skills-section h2{
+    font-size: 2em;
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+.skills-container{
+   display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    gap: 20px;
+}
+
+.skills-card{
+    border: 1px solid var(--color-grey-5);
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: all 0.4s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.skills-card span{
+    font-size: 1.2rem;
+    color: var(--text-color);
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.skills-card label{
+    font-size: 1rem;
+    color: var(--text-color);
+    font-weight: bold;
+}
+
+.skills-card:hover{
+    box-shadow: 1px 2px 15px rgba(0, 0, 0, 0.2);
+    transform: scaleY(1.1);
+    transition: all 0.4s ease-in-out;
+    cursor: pointer;
+}
+
+progress{
+    width: 100%;
+    height: 20px;
+    border: none;
+    border-radius: 20px;
+    background-color: var(--color-grey-5);
+    appearance: none;  
+    -webkit-appearance: none;
+}
+
+progress::-webkit-progress-bar{
+    background-color: var(--color-grey-5);
+    border-radius: 20px;
+}
+
+progress::-webkit-progress-value{
+    background-color: var(--span-color);
+    border-radius: 20px;
+}
+
+progress::-moz-progress-bar{
+    background-color: var(--span-color);
+    border-radius: 20px;
+}
+
+.skill-logo{
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+/* contact section */
+.contact-section{
+    padding: 20px;
+}
+
+.contact-section h2{
+    font-size: 2em;
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 20px;
+}
+
+.contact-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.contact-container form{
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-container input, .contact-container textarea{
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid var(--color-grey-5);
+    width: 300px;
+}
+
+.contact-container button{
+    padding: 10px;
+    background-color: var(--span-color);
+    color: var(--text-color);
+    border-radius: 8px;
+    border: none;
+    width: 300px;
+}
+
+.contact-info p{
+    font-size: 1.1rem;
+}
+
+/* Footer section */
+footer{
+    background-color: var(--color-grey-5);
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p{
+    color: var(--text-color);
+    font-size: 0.9rem;
+}
+
+.social-media{
+    margin-top: 10px;
+}
+
+.social-media a{
+    color: var(--text-color);
+    margin: 0 10px;
+    font-size: 1.2rem;
+    transition: all 0.3s ease-in-out;
+}
+
+.social-media a:hover{
+    transform: scaleY(1.2);
+    transition: all 0.3s ease-in-out;
+}
+
+.fa-facebook-f{
+    color: #3b5998;
+}
+
+.fa-snapchat{
+    color: #fffc00;    
+}
+
+.fa-linkedin-in{
+    color: #0077b5;
+}

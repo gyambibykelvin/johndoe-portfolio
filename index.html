@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animation.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="icon" href="img/john doe.jpg">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <title>John Doe-Portfolio</title>
 </head>
@@ -17,8 +20,8 @@
                 <p>Hi, I'm <span>John Doe</span></p>
                 <p>A Software Engineer • AI Engineer • IT Specialist </p>
 
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero dignissimos labore nihil nisi veniam <br>magni 
-                    ex perspiciatis repellendus consequuntur in! Alias et libero, aperiam nesciunt ducimus dolorum corporis nobis neque.</p>
+                <p>I am a multi-disciplinary Software Engineer, AI Specialist, and IT Professional with a passion for building systems that don't just work, but think. 
+                    With a background rooted in robust infrastructure and a future-focused approach to artificial intelligence, I specialize in turning complex problems into scalable, user-centric solutions.</p>
                 </div>
 
 
@@ -29,7 +32,7 @@
 
             <div class="right-hero">
                 <div class="image">
-              <img src="img/structural engineer.jpg" alt="John Doe" width="500" height="600">  
+              <img src="img/john doe.jpg" alt="John Doe" width="500" height="600">  
                 </div>
             </div>
         </div>
@@ -41,71 +44,150 @@
         <div class="about-container">
             <div class="about">
                 <h2>About <span>Me</span></h2>
-                <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minus assumenda maiores beatae esse quod, adipisci, dolores temporibus mollitia quia, tenetur eum harum eius eveniet cum fugiat nemo animi autem sequi.
-                Repellat at error vitae veritatis doloribus similique ab earum harum exercitationem, aut amet cum animi est sequi laboriosam adipisci non! Accusamus quae quam enim voluptates vitae velit vel expedita similique.
-                Accusamus quo recusandae, fugiat voluptatibus odit magnam ex molestias suscipit dolor laboriosam rem ducimus fugit eos non natus voluptas aliquam error sapiente ab! Voluptatum aliquid ut rerum delectus, maiores amet.
-                Quia, sint! Perferendis obcaecati repellendus earum vel praesentium quasi numquam hic laborum molestiae sint eaque, maiores itaque exercitationem magni quia aliquid deleniti. Id tenetur dicta consequatur laboriosam sint! Magnam, sit?
-                Consectetur iste incidunt, ratione perspiciatis quae sint itaque. Numquam quod nobis dolores est aliquam itaque esse rem porro. Eveniet provident reprehenderit id laudantium, inventore in corporis aspernatur eligendi assumenda! Laboriosam?</p>
+                <p>I am a technology professional with interests in software engineering, artificial intelligence, and IT systems. I focus on building reliable software, 
+                    exploring data-driven intelligent solutions, and understanding how computing systems work together. I value strong technical fundamentals, continuous learning, and applying technology to solve real-world problems.</p>
             </div>
         </div>
     <div class="about-project-container">
         <div class="project-complete">
-            <p>150+</p>
+            <p class="counter">150+</p>
             <p>Projects completed</p>
         </div>
 
-         <div class="project-complete">
-            <p>10+</p>
+         <div class="project-complete" id="years-of-experience">
+            <p class="counter">10+</p>
             <p>Years of experience</p>
         </div>
 
-         <div class="project-complete">
-            <p>115+</p>
+         <div class="project-complete" id="happy-clients">
+            <p class="counter">115+</p>
             <p>Happy Clients</p>
         </div>
     </div>
     </section>
 
     <!-- Project section -->
-     <sectino class="project-section">
+     <section class="project-section">
+        <h2>Projects</h2>
         <div class="project-container">
-            <h2>Projects</h2>
             <div class="project-card">
-                <img src="" alt="project 1">
-                <p>Title</p>
-                <p>Description</p>
+                <img src="img/ecommence.jpg" alt="project 1">
+                <p>E-commence</p>
+                <p>An E-commence web app where users can shop online all around the world.</p>
             </div>
 
             <div class="project-card">
-                <img src="" alt="project 1">
-                <p>Title</p>
-                <p>Description</p>
+                <img src="img/tosy-ai.jpg" alt="project 2">
+                <p>Tosy AI</p>
+                <p>An AI-powered web app that helps users generate content and solve problems.</p>
             </div>
 
             <div class="project-card">
-                <img src="" alt="project 1">
-                <p>Title</p>
-                <p>Description</p>
+                <img src="img/lms.jpg" alt="project 3">
+                <p>Learning Management System</p>
+                <p>An LMS that aid lecturers and student to take test, mark attendance and share information</p>
             </div>
 
             <div class="project-card">
-                <img src="" alt="project 1">
-                <p>Title</p>
-                <p>Description</p>
+                <img src="img/calories tracker.png" alt="project 4">
+                <p>Calories Tracker</p>
+                <p>A web app that helps users track their daily calorie intake and manage their diet.</p>
             </div>
 
             <div class="project-card">
-                <img src="" alt="project 1">
-                <p>Title</p>
-                <p>Description</p>
+                <img src="img/music app.jpg" alt="project 5">
+                <p>Music App</p>
+                <p>A web app that allows users to discover and play music.</p>
             </div>
 
             <div class="project-card">
-                <img src="" alt="project 1">
-                <p>Title</p>
-                <p>Description</p>
+                <img src="img/dating app.jpg" alt="project 6">
+                <p>Dating App</p>
+                <p>A web app that let single people find and connect with potential partners.</p>
             </div>
         </div>
-     </sectino>
+     </section>
+
+     <section class="skills-section">
+        <h2>My Skills</h2>
+        <div class="skills-container">
+            <div class="skills-card">
+                  <i class="fab fa-html5 skill-logo" style="color: #e34f26;"></i>
+                <label for="html">HTML</label>
+               <progress id="html" value="80" max="100">80%</progress>
+               <span>80%</span>
+            </div>
+
+            <div class="skills-card">
+                <i class="fab fa-css3-alt skill-logo" style="color: #264de4;"></i>
+                <label for="css">CSS</label>
+               <progress id="css" value="70" max="100">70%</progress>
+               <span>70%</span>
+        </div>
+
+            <div class="skills-card">
+                <i class="fab fa-js skill-logo" style="color: #f0db4f;"></i>
+                <label for="javascript">JavaScript</label>
+               <progress id="javascript" value="60" max="100">60%</progress>
+               <span>60%</span>
+        </div>
+
+        <div class="skills-card">
+                <i class="fab fa-python skill-logo" style="color: #306998;"></i>
+                <label for="python">Python</label>
+               <progress id="python" value="75" max="100">75%</progress>
+               <span>65%</span>
+        </div>
+
+        <div class="skills-card">
+            <i class="fab fa-git-alt skill-logo" style="color: #f05032;"></i>
+                <label for="git">Git</label>
+               <progress id="git" value="65" max="100">65%</progress>
+               <span>65%</span>
+        </div>
+
+        <div class="skills-card">
+                <i class="fas fa-database skill-logo" style="color: #f29111;"></i>
+                <label for="sql">SQL</label>
+               <progress id="sql" value="50" max="100">50%</progress>
+               <span>50%</span>
+        </div>
+        </div>
+     </section>
+
+     <section class="contact-section">
+        <h2>Contact <span>Me</span></h2>
+        <div class="contact-container">
+            <form action="#">
+                <label for="name">Name</label>
+                <input type="text" placeholder="John Doe" required>
+                <label for="email">Email</label>
+                <input type="email" placeholder="example@email.com" required>
+                <label for="subject">Subject</label>
+                <input type="text" placeholder="Subject" required>
+                <label for="message">Message</label>
+                <textarea placeholder="Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+
+
+            <div class="contact-info">
+                <p><i class="fas fa-phone"></i> +123 456 7890</p>
+                <p><i class="fas fa-envelope"></i> example@email.com</p>
+            </div>
+        </div>
+     </section>
+
+    <footer>
+        <p>&copy; 2026 John Doe. All rights reserved.</p>
+        <div class="social-media">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-snapchat"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+    </footer>
+
+     <script src="script.js"></script>
 </body>
 </html>

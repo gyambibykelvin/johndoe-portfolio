@@ -1,0 +1,42 @@
+/* animation.css */
+
+/* Fade-in animation for sections */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 1s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+/* Example: Apply to sections after a delay */
+.hero.fade-in { animation-delay: 0.2s; }
+.about-section.fade-in { animation-delay: 0.4s; }
+.project-section.fade-in { animation-delay: 0.6s; }
+.skills-section.fade-in { animation-delay: 0.8s; }
+.contact-section.fade-in { animation-delay: 1.0s; }
+footer.fade-in { animation-delay: 1.2s; }
+
+
+/* Project card hover effect */
+.project-card {
+    transition: transform 0.3s ease-in-out;
+}
+
+.project-card:hover {
+    transform: translateY(-10px) scale(1.03); /* Lifts and slightly enlarges the card */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* Adds a subtle shadow */
+}
+
+/* Skills card hover effect */
+.skills-card {
+    transition: transform 0.3s ease-in-out;
+}
+
+.skills-card:hover {
+    transform: translateY(-5px); /* Lifts the card slightly */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* Adds a subtle shadow */
+}
